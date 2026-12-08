@@ -102,3 +102,14 @@ Third-party services and game integrations require appropriate authorization.
 🚧 Under Development
 
 Features and architecture may evolve as development progresses.
+
+## Developer Contact
+
+Telegram
+@casinodev1
+
+Mail
+pontrue1031@gmail.com
+
+Whatsapp
+@iteam365
